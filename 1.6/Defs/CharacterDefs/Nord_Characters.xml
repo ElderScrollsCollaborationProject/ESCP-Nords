@@ -33,9 +33,9 @@
                 <headTypeDef>Male_AverageNormal</headTypeDef>
                 <bodyTypeDef>Hulk</bodyTypeDef>
             </li>
-            <li Class="ESCP.Core.CharacterTraitsDefinition">
+            <li Class="ESCP.Core.CharacterTraitsDefinition" MayRequire="Rick.ESCP.Greybeards">
                 <traits>
-                    <li MayRequire="Rick.ESCP.Greybeards">
+                    <li>
                         <key>ESCP_Trait_WayOfTheVoice</key>
                         <value>0</value>
                     </li>
