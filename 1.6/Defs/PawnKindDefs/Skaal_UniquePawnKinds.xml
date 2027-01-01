@@ -24,7 +24,8 @@
         <factionLeader>true</factionLeader>
         <combatPower>200</combatPower>
         <weaponTags>
-            <li>MeleeWeapon</li>
+            <li>MedievalMeleeDecent</li>
+            <li>MedievalMeleeAdvanced</li>
         </weaponTags>
         <apparelTags>
             <li>IndustrialBasic</li>
@@ -79,7 +80,8 @@
         <label>Skaal warrior</label>
         <combatPower>200</combatPower>
         <weaponTags>
-            <li>MeleeWeapon</li>
+            <li>MedievalMeleeDecent</li>
+            <li>MedievalMeleeAdvanced</li>
         </weaponTags>
         <skills>
             <li>

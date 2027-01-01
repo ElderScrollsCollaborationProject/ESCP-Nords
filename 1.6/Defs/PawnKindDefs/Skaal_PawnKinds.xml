@@ -40,8 +40,8 @@
         <maxGenerationAge>45</maxGenerationAge>
         <weaponMoney>200~500</weaponMoney>
         <weaponTags>
-            <li>Ranged</li>
-            <li>MedievalRanged</li>
+            <li>NeolithicRangedBasic</li>
+            <li>NeolithicRangedDecent</li>
         </weaponTags>
         <apparelMoney>100~250</apparelMoney>
         <apparelTags>
@@ -68,7 +68,8 @@
         <maxGenerationAge>50</maxGenerationAge>
         <weaponMoney>300~700</weaponMoney>
         <weaponTags>
-            <li>MeleeWeapon</li>
+            <li>MedievalMeleeDecent</li>
+            <li>MedievalMeleeAdvanced</li>
         </weaponTags>
         <apparelMoney>200~500</apparelMoney>
         <apparelTags>

@@ -24,7 +24,8 @@
         <factionLeader>true</factionLeader>
         <combatPower>200</combatPower>
         <weaponTags>
-            <li>MeleeWeapon</li>
+            <li>MedievalMeleeDecent</li>
+            <li>MedievalMeleeAdvanced</li>
         </weaponTags>
         <apparelTags>
             <li>ESCP_Nord_Thane</li>
@@ -55,7 +56,8 @@
         <factionLeader>true</factionLeader>
         <combatPower>200</combatPower>
         <weaponTags>
-            <li>MeleeWeapon</li>
+            <li>MedievalMeleeDecent</li>
+            <li>MedievalMeleeAdvanced</li>
         </weaponTags>
         <apparelTags>
             <li>ESCP_Nord_Thane</li>
@@ -83,7 +85,8 @@
         <label>Jarl</label>
         <combatPower>200</combatPower>
         <weaponTags>
-            <li>MeleeWeapon</li>
+            <li>MedievalMeleeDecent</li>
+            <li>MedievalMeleeAdvanced</li>
         </weaponTags>
         <apparelTags>
             <li>ESCP_Nord_Thane</li>

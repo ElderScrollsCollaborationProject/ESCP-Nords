@@ -42,7 +42,8 @@
         <maxGenerationAge>40</maxGenerationAge>
         <weaponMoney>300~600</weaponMoney>
         <weaponTags>
-            <li>MeleeWeapon</li>
+            <li>MedievalMeleeDecent</li>
+            <li>MedievalMeleeAdvanced</li>
         </weaponTags>
         <apparelMoney>100~250</apparelMoney>
         <apparelTags>
@@ -68,8 +69,8 @@
         <maxGenerationAge>38</maxGenerationAge>
         <weaponMoney>300~600</weaponMoney>
         <weaponTags>
-            <li>Ranged</li>
-            <li>MedievalRanged</li>
+            <li>NeolithicRangedBasic</li>
+            <li>NeolithicRangedDecent</li>
         </weaponTags>
         <apparelMoney>80~200</apparelMoney>
         <apparelTags>
@@ -92,7 +93,8 @@
         <maxGenerationAge>35</maxGenerationAge>
         <weaponMoney>400~800</weaponMoney>
         <weaponTags>
-            <li>MeleeWeapon</li>
+            <li>MedievalMeleeDecent</li>
+            <li>MedievalMeleeAdvanced</li>
         </weaponTags>
         <apparelMoney>150~300</apparelMoney>
         <apparelTags>
@@ -119,7 +121,8 @@
         <maxGenerationAge>50</maxGenerationAge>
         <weaponMoney>600~1000</weaponMoney>
         <weaponTags>
-            <li>MeleeWeapon</li>
+            <li>MedievalMeleeDecent</li>
+            <li>MedievalMeleeAdvanced</li>
         </weaponTags>
         <apparelMoney>300~600</apparelMoney>
         <apparelTags>
@@ -146,7 +149,8 @@
         <maxGenerationAge>55</maxGenerationAge>
         <weaponMoney>900~1500</weaponMoney>
         <weaponTags>
-            <li>MeleeWeapon</li>
+            <li>MedievalMeleeDecent</li>
+            <li>MedievalMeleeAdvanced</li>
         </weaponTags>
         <apparelMoney>600~1200</apparelMoney>
         <apparelTags>
